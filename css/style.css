@@ -1,0 +1,224 @@
+*{
+    margin: 0;
+    padding: 0;
+    outline: 0;
+    box-sizing: border-box;
+    font-family: "Exo 2", sans-serif;
+}
+ul, ol{
+    list-style-type: none;
+}
+a{
+    text-decoration: none;
+    display: inline-block;
+}
+h1,h2,h3,h4,h5,h6,p{
+    margin: 0;
+    padding: 0;
+    line-height: .5px;
+}
+.container{
+    width: 1320.5px;
+    margin: 0 auto;
+}
+#day1{
+    padding-top: 35px;
+    padding-bottom: 35px;
+    align-items: center;
+    text-align: center;
+    display: flex;
+    color: rgb(4, 44, 44);
+}
+.picwithtext{
+    display: flex;
+    justify-content: space-around;
+    column-gap: 175px;
+}
+.text{
+    text-align: left;
+}
+.text h1{
+    margin-top: 15px;
+}
+.text h3{
+    margin-top: 35px;
+    margin-bottom: 35px;
+}
+.text p{
+    line-height: 25px;
+    margin-bottom: 15px;
+}
+.text h5 a{
+    font-size: 25px;
+    margin-top: 5px;
+}
+.text h4 label{
+    line-height: 25px;
+}
+#day2{
+    background: #000;
+    padding-top: 35px;
+    padding-bottom: 35px;
+}
+.divflex{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.div1{
+    padding: 155px 0px;
+    text-align: center;
+    width: 355px;
+    font-weight: 500;
+    font-size: 55px;
+    border-radius: 15% 0% 15% 0%;
+    background-image: linear-gradient(to left bottom, #007dcc, #5e8ad8, #8b98e2, #afa7eb, #cfb7f4, #cfb2f1, #cfaded, #cfa8e9, #b28dd9, #9274ca, #6f5dbc, #4647ae);
+}
+.div2{
+    background-image: linear-gradient(to right bottom, #007dcc, #5e8ad8, #8b98e2, #afa7eb, #cfb7f4, #cfb2f1, #cfaded, #cfa8e9, #b28dd9, #9274ca, #6f5dbc, #4647ae);
+    padding: 155px 0px;
+    text-align: center;
+    width: 355px;
+    font-weight: 500;
+    font-size: 55px;
+    border-radius:  0% 15% 0% 15%;
+}
+#day3{
+    background: url(../images/Saudia_Arabia1.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    padding-top: 355px;
+    padding-bottom: 395px;
+    align-items: center;
+}
+.div3{
+    background: rgba(255, 218, 185, 0.259);
+    text-align: center;
+    align-items: center;
+    font-size: 35px;
+    font-weight: 500;
+}
+#day4{
+    background: #9FA1FF;
+    padding-top: 155px;
+    padding-bottom: 195px;
+    align-items: center;
+    text-align: center;
+}
+.div4{
+    text-align: center;
+    font-size: 25px;
+    font-weight: 500;
+    position: relative;
+}
+.div4::after{
+    position: absolute;
+    content: "";
+    background: gold;
+    width: 351px;
+    height: 3px;
+    top: 33%;
+    left: 13%;
+}
+.div4::before{
+    position: absolute;
+    content: "";
+    background: gold;
+    width: 351px;
+    height: 3px;
+    top: 69%;
+    right: 13%;
+}
+.div4 span::before{
+    position: absolute;
+    content: "";
+    background: silver;
+    width: 3px;
+    height: 151px;
+    top: 51%;
+    right: 5%;
+}
+.div4 span::after{
+    position: absolute;
+    content: "";
+    background: silver;
+    width: 3px;
+    height: 151px;
+    top: 105%;
+    left: 5%;
+}
+#day5{
+    background: #ffef01;
+    text-align: center;
+    align-items: center;
+}
+.menubar{
+    display: flex;
+    justify-content: space-evenly;
+    color: red;
+    font-size: 25px;
+    align-items: center;
+    font-weight: 500;
+}
+.pic{
+    width: 15%;
+}
+.logo{
+    display: flex;
+    font-size: 15px;
+    width: 175px;
+    column-gap: 15px;
+    position: relative;
+}
+.logo button{
+    position: absolute;
+    top: 48.1%;
+    right: -32.1%;
+}
+.logo ul li a{
+    color: red;
+    font-size: 15px;
+    font-weight: 500;
+    transition: .5s;
+}
+.logo ul li a:hover{
+    color: #000;
+}
+.home{
+    color: red;
+    width: 75%;
+    text-align: center;
+    align-items: center;
+    padding-left: 15px;
+}
+.home ul{
+    display: flex;
+    column-gap: 25px;
+}
+.home ul li a{
+    color: red;
+    font-weight: 700;
+    transition: .5s;
+}
+.home ul li a:hover{
+    color: #000;
+}
+.sign{
+    color: #000;
+    display: inline-block;
+}
+.sign label{
+    padding-bottom: 35px;
+}
+footer{
+    color: #000;
+    text-align: center;
+    font-size: 35px;
+    font-weight: 500;
+    transition: .5s;
+    background-color: #4647ae;
+}
+footer:hover{
+    color: #6f5dbc;
+}
